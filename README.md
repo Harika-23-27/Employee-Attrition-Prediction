@@ -25,7 +25,7 @@ IBM HR Analytics Employee Attrition Dataset
 
 ## Deployment Link
 
-👇🏼🖥️
+🖥️
 https://employee-attrition-prediction-e355nrcky7t3kx5wo2znn7.streamlit.app/
 
 
