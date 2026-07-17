@@ -23,6 +23,12 @@ This project predicts whether an employee is likely to stay in or leave a compan
 ## Dataset
 IBM HR Analytics Employee Attrition Dataset
 
+## Deployment Link
+
+👇🏼🖥️
+https://employee-attrition-prediction-e355nrcky7t3kx5wo2znn7.streamlit.app/
+
+
 ## How to Run
 
 Install the required libraries:
